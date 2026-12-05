@@ -1164,7 +1164,7 @@
     "testnet_activation_epoch": 977,
     "devnet_activation_epoch": 1084,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1000,
     "description": ""
   },
   {
@@ -1188,7 +1188,7 @@
     "testnet_activation_epoch": 977,
     "devnet_activation_epoch": 1085,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1001,
     "description": ""
   },
   {
@@ -1212,7 +1212,7 @@
     "testnet_activation_epoch": 977,
     "devnet_activation_epoch": 1090,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1003,
     "description": ""
   },
   {
@@ -1236,7 +1236,7 @@
     "testnet_activation_epoch": 977,
     "devnet_activation_epoch": 1092,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1104,
     "description": ""
   },
   {
@@ -1260,7 +1260,7 @@
     "testnet_activation_epoch": 977,
     "devnet_activation_epoch": 1093,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1004,
     "description": ""
   },
   {
@@ -1284,7 +1284,7 @@
     "testnet_activation_epoch": 978,
     "devnet_activation_epoch": 1095,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1006,
     "description": ""
   },
   {
@@ -1308,7 +1308,7 @@
     "testnet_activation_epoch": 979,
     "devnet_activation_epoch": 1096,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1007,
     "description": ""
   },
   {
@@ -1334,7 +1334,7 @@
     "testnet_activation_epoch": 957,
     "devnet_activation_epoch": 1073,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1097,
     "description": ""
   },
   {
@@ -1358,7 +1358,7 @@
     "testnet_activation_epoch": 958,
     "devnet_activation_epoch": 1074,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1098,
     "description": ""
   },
   {
@@ -1404,6 +1404,266 @@
     "min_jito_versions": [],
     "planned_testnet_order": null,
     "testnet_activation_epoch": 981,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": ""
+  },
+  {
+    "key": "RMsTKfD6hZnBhhNvgGBeKNrqCNkeoP3DYYxNtcuWtRg",
+    "title": "SIMD-0599: Remove inactive stakes from stake delegations",
+    "simd_link": [],
+    "simds": [],
+    "owners": [],
+    "min_agave_versions": [
+      "v4.4.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": 1081,
+    "devnet_activation_epoch": 1218,
+    "comms_required": null,
+    "mainnet_activation_epoch": 1106,
+    "description": ""
+  },
+  {
+    "key": "rntCigrTppP5JdZz7K8TyN9sMzLdAcXp8SejYpVpX6D",
+    "title": "SIMD-0437-3: Set lamports per byte to 2575",
+    "simd_link": [],
+    "simds": [],
+    "owners": [],
+    "min_agave_versions": [
+      "v4.3.0-rc.1"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": 1093,
+    "devnet_activation_epoch": 1222,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": ""
+  },
+  {
+    "key": "EhisBfVtGvEA8bVCVN5VMaYEaX6iTfoUrmcDi8LY7Kxy",
+    "title": "SIMD-0433: Loader V3 Set Program Data to ELF Length",
+    "simd_link": [],
+    "simds": [],
+    "owners": [],
+    "min_agave_versions": [
+      "v4.4.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": 1094,
+    "devnet_activation_epoch": 1223,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": ""
+  },
+  {
+    "key": "B8JJXCy5amZyWG9r7EnUYLwzXSXTxG7GZ1qZ1qggo83g",
+    "title": "SIMD-0500: Disable deployment of SBPF v0, v1 and v2 programs",
+    "simd_link": [],
+    "simds": [],
+    "owners": [],
+    "min_agave_versions": [
+      "v4.1.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v1.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": 1097,
+    "devnet_activation_epoch": 1224,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": ""
+  },
+  {
+    "key": "FEEXbxUuKobtrt1qNK5pjtzbPQhsppBTrNNG74xu4mai",
+    "title": "SIMD-0290: Relax block constraint requiring valid fee-payer",
+    "simd_link": [],
+    "simds": [],
+    "owners": [],
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": ""
+  },
+  {
+    "key": "s5o4YoA9zUrw9j4v335ncdG5PpznDBsrgM6CvUGrasA",
+    "title": "SIMD-0504: Stricter shred validation",
+    "simd_link": [],
+    "simds": [],
+    "owners": [],
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": ""
+  },
+  {
+    "key": "expHkkpN92z71GU7EwB7AXCy8Mz4kzDJFpGY1dZV9A7",
+    "title": "SIMD-0529: big_integer mod_exp syscall",
+    "simd_link": [],
+    "simds": [],
+    "owners": [],
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": ""
+  },
+  {
+    "key": "SeRjtX7Abiq5hQYbzdCny266oveDseHZh9tnrs2cdVC",
+    "title": "SIMD-0565: Enable secp256r1 syscalls",
+    "simd_link": [],
+    "simds": [],
+    "owners": [],
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": ""
+  },
+  {
+    "key": "FCsQnd4V52NESBhVURWYSWBbmLFzgxEZVC2WngzHzp1u",
+    "title": "SIMD-0690: Hash validation in Core BPF program migrations and upgrades",
+    "simd_link": [],
+    "simds": [],
+    "owners": [],
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": ""
+  },
+  {
+    "key": "pata6uFabFDejC1U7rpmFj9s1FhmiPyWk6D51U1ksx3",
+    "title": "SIMD-0567: CU-optimized ATA program",
+    "simd_link": [],
+    "simds": [],
+    "owners": [],
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": ""
+  },
+  {
+    "key": "rntD7invRBswCAdKtRsh1G4psKjrPdS3BKqtnA78C7N",
+    "title": "SIMD-0437-4: Set lamports per byte to 1322",
+    "simd_link": [],
+    "simds": [],
+    "owners": [],
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": ""
+  },
+  {
+    "key": "7AzqUCKQjoCKhWDDHgEYkTY8iRwWtuuxHogcmx1UJzR8",
+    "title": "SIMD-0607: Remove floating point from runtime inflation",
+    "simd_link": [],
+    "simds": [],
+    "owners": [],
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": ""
+  },
+  {
+    "key": "ddibiks7RHZR69QXYMCmk4EZNt6WckspTqEEWv6cS38",
+    "title": "SIMD-0550: Double disinflation rate",
+    "simd_link": [],
+    "simds": [],
+    "owners": [],
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
     "devnet_activation_epoch": null,
     "comms_required": null,
     "mainnet_activation_epoch": null,
